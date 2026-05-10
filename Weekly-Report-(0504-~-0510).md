@@ -30,8 +30,10 @@
 > **경로:** [sepan.kr/region](https://www.sepan.kr/region) → 좌측 카테고리 `경제` → 각 탭 선택
 
 <!-- 📸 상권개요 화면 스크린샷 -->
+<img width="1007" height="725" alt="스크린샷 2026-05-10 오후 5 23 02" src="https://github.com/user-attachments/assets/fff69271-37f5-4ffe-83cd-3e4a099cc60e" />
 
 <!-- 📸 업종현황 도넛차트 + 지도 스크린샷 -->
+<img width="1010" height="768" alt="스크린샷 2026-05-10 오후 5 22 34" src="https://github.com/user-attachments/assets/dda51425-8ebe-4357-90c1-1bc43088c197" />
 
 ### 2. 공동주택 정보 — 주거·부동산 카테고리 첫 화면
 
@@ -44,6 +46,7 @@
 > **경로:** [sepan.kr/region](https://www.sepan.kr/region) → 좌측 카테고리 `주거·부동산` → `공동주택 정보`
 
 <!-- 📸 공동주택 정보 화면 스크린샷 -->
+<img width="1006" height="717" alt="스크린샷 2026-05-10 오후 5 23 57" src="https://github.com/user-attachments/assets/92d73466-0f12-4aa5-b83c-d40066f6bf2a" />
 
 ### 3. 역대선거분석 — 디자인 정리 + 데이터 보정
 
